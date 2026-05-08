@@ -1,0 +1,48 @@
+{
+  "name": "@mikael661/mcp-notion",
+  "version": "0.1.0",
+  "description": "Read-only Notion MCP server with markdown-first page rendering and workspace analytics. Built for Claude Code, Claude Desktop, and any MCP client.",
+  "type": "module",
+  "main": "src/server.js",
+  "bin": {
+    "mcp-notion": "src/server.js"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node scripts/smoke-test.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "@notionhq/client": "^2.2.15",
+    "zod": "^3.23.8"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT",
+  "author": "Mikael661 <https://github.com/Mikael661>",
+  "homepage": "https://github.com/Mikael661/mcp-notion",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Mikael661/mcp-notion.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Mikael661/mcp-notion/issues"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "notion",
+    "claude",
+    "claude-code",
+    "anthropic",
+    "markdown",
+    "knowledge-base"
+  ]
+}
